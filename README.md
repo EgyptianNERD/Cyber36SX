@@ -1,4 +1,4 @@
-# CyberOS v2.00 (R36SX V2.6 and V2.7 / HiChip HC16xx)
+# CyberOS (R36SX V2.6 and V2.7 / HiChip HC16xx)
 
 A custom cyberdeck OS, launcher, and **USB PC-control suite** for the **R36SX V2.7** (HiChip HC16xx, MIPS32r2, stock `4.4.186-release` kernel) running **Debian 12.15 (`mipsel`)**.
 
